@@ -42,3 +42,4 @@ The style profile is context and retrieval data, not fine-tuning or permanent mo
 ## Tests
 
 Run the included unit tests with `python -m unittest discover -s tests -v`.
+# Writing-imitator
